@@ -1,0 +1,33 @@
+*{
+    box-sizing: border-box;
+    margin: 0%;
+    padding: 0%;
+}
+:root {
+        --color-beige:#EBEBD8;
+        --color-sage-green:#637545;
+        --color-dark-green:#455230;
+        --color-forest-green:#9BA685;
+      }
+      body{
+        font-family:Verdana, Geneva, Tahoma, sans-serif;
+        background-color: var(--color-sage-green);
+      }
+      ol{
+        list-style-type: disc;
+      }
+      ol li::first-letter{
+        text-transform: uppercase;
+        font-size: x-large;
+        font-width: bold;
+        color: var(--color-dark-green);
+      }
+      ul{
+        list-style-type: lower-alpha;
+      }
+      ul li::first-letter{
+        text-transform: lowercase;
+        font-size:medium;
+        font-width: bold;
+        color: var(--color-beige);
+      }
