@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Nav Bar</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #fcdade; 
+      padding: 0 30px;
+    }
+
+    nav img {
+      height: 100px; 
+    }
+
+    /* The menu list */
+    nav ul {
+      display: flex;           
+      list-style: none;        
+      margin: 0;
+      padding: 0;
+      gap: 20px;
+    }
+
+    nav a {
+      text-decoration: none;   
+      color: #7b3f2e;          
+      padding: 8px 14px;
+      border-radius: 20px;
+    }
+
+    
+    nav a:hover {
+      background-color: #ff9eb8;
+      color: white;
+    }
+  </style>
+</head>
+
+<body>
+  <nav>
+    <img src="/Image/logo.png">
+
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Services</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+</body>
+</html>
