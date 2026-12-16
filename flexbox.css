@@ -1,0 +1,24 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.box{
+    background-color: lightblue;
+    height: 150px;
+    width: 150px;
+    margin: 100px;
+    color: navy;
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.boxwrapper{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
